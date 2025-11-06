@@ -1,0 +1,1 @@
+import{Q as r,c as t,j as e,r as o,a as n}from"./QueryClientProvider-ZSou9XUE.js";const s=new r;t.createRoot(document.getElementById("root")).render(e.jsx(o.StrictMode,{children:e.jsx(n,{client:s,children:e.jsx("div",{children:"Hello"})})}));
